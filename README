@@ -1,22 +1,11 @@
 The code of BLAF. 
-- **Cylinder case**: The data can be downloaded from the open-source repository by Prof. Santos:  
-  https://github.com/OrchardLANL/Senseiver  
-  and from Zenodo:  
-  https://zenodo.org/records/8290040
+Cylinder case: The data can be downloaded from the open-source repository by Prof. Santos at https://github.com/OrchardLANL/Senseiver and from Zenodo at https://zenodo.org/records/8290040.
 
-- **Airfoil case**: The data can be downloaded from the open-source repository by Prof. Xiaoyu Zhao:  
-  https://github.com/zhaoxiaoyu1995/Gappy-nn  
-  and from the following SharePoint link:  
-  https://nudteducn-my.sharepoint.com/:f:/g/personal/zhaoxiaoyu13_nudt_edu_cn/EmONKDe3xThLtPKQpmPY74EBGeZWgN2w4QaokhLlB1-paA?e=H4gasl
+Airfoil case: The data can be downloaded from the open-source repository by Prof. Xiaoyu Zhao at https://github.com/zhaoxiaoyu1995/Gappy-nn and from the following SharePoint link: https://nudteducn-my.sharepoint.com/:f:/g/personal/zhaoxiaoyu13_nudt_edu_cn/EmONKDe3xThLtPKQpmPY74EBGeZWgN2w4QaokhLlB1-paA?e=H4gasl
 
-- **ns_forcing data**: The data can be downloaded from the open-source repository by the NeuralOperator Team:  
-  https://github.com/neuraloperator/neuraloperator  
-  and from Zenodo:  
-  https://zenodo.org/records/12825163
+ns_forcing data: The data can be downloaded from the open-source repository by the NeuralOperator Team at https://github.com/neuraloperator/neuraloperator and from Zenodo at https://zenodo.org/records/12825163.
 
-- **Multiphysics data**: The data can be downloaded from the open-source repository by Prof. Deng:  
-  https://github.com/DENG-MIT/CoFFe  
-  and from Zenodo:  
-  https://doi.org/10.5281/zenodo.14207417
+Multiphysics data: The data can be downloaded from the open-source repository by Prof. Deng at https://github.com/DENG-MIT/CoFFe and from Zenodo at https://doi.org/10.5281/zenodo.14207417.
+
 
 If you have any questions, please feel free to open an issue in the Issues section, or contact me by email.
